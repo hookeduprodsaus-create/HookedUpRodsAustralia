@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hooked Up Rods Australia | Premium Custom Fishing Rods</title>
+
+<meta name="description"
+content="Premium custom fishing rods and professional reel servicing in Adelaide, South Australia. Built by anglers using premium components.">
+
+<meta name="keywords"
+content="Custom Fishing Rods, Sabre Rods, Seeker Rods, Fuji Components, Reel Servicing Adelaide, Custom Rod Builder Australia">
+
+<meta name="author"
+content="Hooked Up Rods Australia">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="assets/css/style.css">
+
+</head>
+
+<body>
+
+<!-- ===========================
+Navigation
+=========================== -->
+
+<header>
+
+<nav class="navbar">
+
+<div class="container">
+
+<a href="#" class="logo">
+
+<img src="assets/images/logo.png"
+alt="Hooked Up Rods Australia Logo">
+
+</a>
+
+<ul class="nav-links">
+
+<li><a href="#">Home</a></li>
+
+<li><a href="#breamnhell">Bream'n Hell</a></li>
+
+<li><a href="#services">Services</a></li>
+
+<li><a href="#gallery">Gallery</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+<a href="#contact"
+class="btn btn-primary">
+
+Request Quote
+
+</a>
+
+<div class="hamburger">
+
+<span></span>
+<span></span>
+<span></span>
+
+</div>
+
+</div>
+
+</nav>
+
+</header>
+
+<!-- ===========================
+Hero
+=========================== -->
+
+<section class="hero">
+
+<div class="hero-overlay"></div>
+
+<div class="container hero-content">
+
+<p class="eyebrow">
+
+HAND BUILT IN ADELAIDE • SOUTH AUSTRALIA
+
+</p>
+
+<h1>
+
+Premium Custom Fishing Rods
+
+</h1>
+
+<p class="hero-description">
+
+Designed for tournament anglers, estuary fishers and offshore
+enthusiasts who demand exceptional performance.
+
+Every Hooked Up Rod is individually handcrafted using premium
+Australian blanks and world-class components.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="#breamnhell"
+class="btn btn-primary">
+
+Explore Custom Rods
+
+</a>
+
+<a href="#services"
+class="btn btn-outline">
+
+Reel Servicing
+
+</a>
+
+</div>
+
+</div>
+
+<a href="#intro"
+class="scroll-down">
+
+<span></span>
+
+Scroll
+
+</a>
+
+</section>
+
+<!-- ===========================
+Intro
+=========================== -->
+
+<section id="intro"
+class="intro">
+
+<div class="container">
+
+<div class="intro-grid">
+
+<div>
+
+<h2>
+
+Built For Anglers.
+Not Production Lines.
+
+</h2>
+
+<p>
+
+Hooked Up Rods Australia specialises in handcrafted custom
+fishing rods built specifically for Australian conditions.
+
+Every build is tailored to suit your fishing style,
+preferred components and personal finish.
+
+</p>
+
+<p>
+
+Whether you're chasing tournament bream, barra,
+snapper or offshore pelagics,
+our goal is simple—
+
+build the best rod you've ever owned.
+
+</p>
+
+</div>
+
+<div class="intro-image">
+
+<img src="assets/images/workshop.jpg"
+alt="Custom Fishing Rod Workshop">
+
+</div>
+
+</div>
+
+</div>
+
+</section>
